@@ -2,37 +2,37 @@
 <rect width="540" height="352" rx="10" fill="#1e1e2e"/>
 <g font-family="Segoe UI, Ubuntu, sans-serif" fill="#cdd6f4">
 <text x="22" y="30" font-size="16" font-weight="600">Weekly coding languages</text>
-<text x="22" y="52" font-size="12" fill="#a6adc8">21 hrs 21 mins · last 7 days</text>
+<text x="22" y="52" font-size="12" fill="#a6adc8">20 hrs 36 mins · last 7 days</text>
 <text x="22" y="90" font-size="13">Vibecoding</text>
-<text x="518" y="90" font-size="12" fill="#bac2de" text-anchor="end">16 hrs 10 mins · 75.7%</text>
+<text x="518" y="90" font-size="12" fill="#bac2de" text-anchor="end">16 hrs 24 mins · 79.6%</text>
 <rect x="22" y="96" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="96" width="375.57" height="7" rx="3.5" fill="#cba6f7"/>
-<text x="22" y="124" font-size="13">Kotlin</text>
-<text x="518" y="124" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 19 mins · 6.1%</text>
+<rect x="22" y="96" width="394.77" height="7" rx="3.5" fill="#cba6f7"/>
+<text x="22" y="124" font-size="13">Python</text>
+<text x="518" y="124" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 46 mins · 3.7%</text>
 <rect x="22" y="130" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="130" width="30.45" height="7" rx="3.5" fill="#89b4fa"/>
-<text x="22" y="158" font-size="13">Python</text>
-<text x="518" y="158" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 40 mins · 3.1%</text>
+<rect x="22" y="130" width="18.50" height="7" rx="3.5" fill="#89b4fa"/>
+<text x="22" y="158" font-size="13">Qml</text>
+<text x="518" y="158" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 43 mins · 3.5%</text>
 <rect x="22" y="164" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="164" width="15.33" height="7" rx="3.5" fill="#94e2d5"/>
-<text x="22" y="192" font-size="13">Nix</text>
-<text x="518" y="192" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 34 mins · 2.6%</text>
+<rect x="22" y="164" width="17.41" height="7" rx="3.5" fill="#94e2d5"/>
+<text x="22" y="192" font-size="13">Kotlin</text>
+<text x="518" y="192" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 32 mins · 2.6%</text>
 <rect x="22" y="198" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="198" width="13.09" height="7" rx="3.5" fill="#a6e3a1"/>
-<text x="22" y="226" font-size="13">XML</text>
-<text x="518" y="226" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 31 mins · 2.4%</text>
+<rect x="22" y="198" width="12.95" height="7" rx="3.5" fill="#a6e3a1"/>
+<text x="22" y="226" font-size="13">Markdown</text>
+<text x="518" y="226" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 31 mins · 2.5%</text>
 <rect x="22" y="232" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="232" width="12.00" height="7" rx="3.5" fill="#f9e2af"/>
-<text x="22" y="260" font-size="13">Qml</text>
-<text x="518" y="260" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 31 mins · 2.4%</text>
+<rect x="22" y="232" width="12.60" height="7" rx="3.5" fill="#f9e2af"/>
+<text x="22" y="260" font-size="13">XML</text>
+<text x="518" y="260" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 31 mins · 2.5%</text>
 <rect x="22" y="266" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="266" width="11.95" height="7" rx="3.5" fill="#fab387"/>
-<text x="22" y="294" font-size="13">Markdown</text>
-<text x="518" y="294" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 28 mins · 2.1%</text>
+<rect x="22" y="266" width="12.45" height="7" rx="3.5" fill="#fab387"/>
+<text x="22" y="294" font-size="13">Typescript</text>
+<text x="518" y="294" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 19 mins · 1.5%</text>
 <rect x="22" y="300" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="300" width="10.66" height="7" rx="3.5" fill="#f38ba8"/>
-<text x="22" y="328" font-size="13">TOML</text>
-<text x="518" y="328" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 22 mins · 1.7%</text>
+<rect x="22" y="300" width="7.44" height="7" rx="3.5" fill="#f38ba8"/>
+<text x="22" y="328" font-size="13">Elm</text>
+<text x="518" y="328" font-size="12" fill="#bac2de" text-anchor="end">0 hrs 11 mins · 0.9%</text>
 <rect x="22" y="334" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="334" width="8.38" height="7" rx="3.5" fill="#89dceb"/>
+<rect x="22" y="334" width="4.27" height="7" rx="3.5" fill="#89dceb"/>
 </g></svg>
