@@ -2,37 +2,37 @@
 <rect width="540" height="352" rx="10" fill="#1e1e2e"/>
 <g font-family="Segoe UI, Ubuntu, sans-serif" fill="#cdd6f4">
 <text x="22" y="30" font-size="16" font-weight="600">Weekly coding languages</text>
-<text x="22" y="52" font-size="12" fill="#a6adc8">50 hrs 5 mins · last 7 days</text>
+<text x="22" y="52" font-size="12" fill="#a6adc8">47 hrs 9 mins · last 7 days</text>
 <text x="22" y="90" font-size="13">Vibecoding</text>
-<text x="518" y="90" font-size="12" fill="#bac2de" text-anchor="end">30 hrs 10 mins · 60.2%</text>
+<text x="518" y="90" font-size="12" fill="#bac2de" text-anchor="end">29 hrs 4 mins · 61.6%</text>
 <rect x="22" y="96" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="96" width="298.84" height="7" rx="3.5" fill="#cba6f7"/>
+<rect x="22" y="96" width="305.73" height="7" rx="3.5" fill="#cba6f7"/>
 <text x="22" y="124" font-size="13">Markdown</text>
-<text x="518" y="124" font-size="12" fill="#bac2de" text-anchor="end">3 hrs 39 mins · 7.3%</text>
+<text x="518" y="124" font-size="12" fill="#bac2de" text-anchor="end">3 hrs 3 mins · 6.5%</text>
 <rect x="22" y="130" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="130" width="36.16" height="7" rx="3.5" fill="#89b4fa"/>
+<rect x="22" y="130" width="32.14" height="7" rx="3.5" fill="#89b4fa"/>
 <text x="22" y="158" font-size="13">Elm</text>
-<text x="518" y="158" font-size="12" fill="#bac2de" text-anchor="end">2 hrs 50 mins · 5.7%</text>
+<text x="518" y="158" font-size="12" fill="#bac2de" text-anchor="end">2 hrs 50 mins · 6.0%</text>
 <rect x="22" y="164" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="164" width="28.02" height="7" rx="3.5" fill="#94e2d5"/>
+<rect x="22" y="164" width="29.76" height="7" rx="3.5" fill="#94e2d5"/>
 <text x="22" y="192" font-size="13">Typescript</text>
-<text x="518" y="192" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 51 mins · 3.7%</text>
+<text x="518" y="192" font-size="12" fill="#bac2de" text-anchor="end">2 hrs 16 mins · 4.8%</text>
 <rect x="22" y="198" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="198" width="18.30" height="7" rx="3.5" fill="#a6e3a1"/>
-<text x="22" y="226" font-size="13">Nix</text>
-<text x="518" y="226" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 51 mins · 3.7%</text>
+<rect x="22" y="198" width="23.76" height="7" rx="3.5" fill="#a6e3a1"/>
+<text x="22" y="226" font-size="13">TSX</text>
+<text x="518" y="226" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 50 mins · 3.9%</text>
 <rect x="22" y="232" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="232" width="18.30" height="7" rx="3.5" fill="#f9e2af"/>
-<text x="22" y="260" font-size="13">TSX</text>
-<text x="518" y="260" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 48 mins · 3.6%</text>
+<rect x="22" y="232" width="19.24" height="7" rx="3.5" fill="#f9e2af"/>
+<text x="22" y="260" font-size="13">Nix</text>
+<text x="518" y="260" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 26 mins · 3.1%</text>
 <rect x="22" y="266" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="266" width="17.91" height="7" rx="3.5" fill="#fab387"/>
+<rect x="22" y="266" width="15.18" height="7" rx="3.5" fill="#fab387"/>
 <text x="22" y="294" font-size="13">Python</text>
-<text x="518" y="294" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 38 mins · 3.3%</text>
+<text x="518" y="294" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 26 mins · 3.0%</text>
 <rect x="22" y="300" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="300" width="16.17" height="7" rx="3.5" fill="#f38ba8"/>
+<rect x="22" y="300" width="15.13" height="7" rx="3.5" fill="#f38ba8"/>
 <text x="22" y="328" font-size="13">Json</text>
-<text x="518" y="328" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 9 mins · 2.3%</text>
+<text x="518" y="328" font-size="12" fill="#bac2de" text-anchor="end">1 hrs 13 mins · 2.6%</text>
 <rect x="22" y="334" width="496" height="7" rx="3.5" fill="#45475a"/>
-<rect x="22" y="334" width="11.41" height="7" rx="3.5" fill="#89dceb"/>
+<rect x="22" y="334" width="12.85" height="7" rx="3.5" fill="#89dceb"/>
 </g></svg>
